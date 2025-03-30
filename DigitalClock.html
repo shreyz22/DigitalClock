@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #121212;
+            font-family: Arial, sans-serif;
+        }
+        
+        .clock-container {
+            background-color: #1e1e1e;
+            padding: 30px 50px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+            text-align: center;
+        }
+        
+        .clock {
+            font-size: 60px;
+            font-weight: bold;
+            color: #4fc3f7;
+            text-shadow: 0 0 10px rgba(79, 195, 247, 0.5);
+            margin-bottom: 10px;
+        }
+        
+        .date {
+            font-size: 20px;
+            color: #bbbbbb;
+        }
+        
+        .seconds {
+            color: #ff5252;
+        }
+        
+        .ampm {
+            font-size: 24px;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="clock-container">
+        <div class="clock" id="clock">00:00:<span class="seconds">00</span> <span class="ampm">AM</span></div>
+        <div class="date" id="date">Monday, January 1, 2025</div>
+    </div>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            
+            let hours = now.getHours();
+            const ampm = hours >= 12 ? 'PM' : 'AM';
+            hours = hours % 12;
+            hours = hours ? hours : 12; 
+            
+            const minutes = now.getMinutes().toString().padStart(2, '0');
+            const seconds = now.getSeconds().toString().padStart(2, '0');
+            
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            const dateString = now.toLocaleDateString('en-US', options);
+            
+            document.getElementById('clock').innerHTML = 
+                `${hours}:${minutes}:<span class="seconds">${seconds}</span> <span class="ampm">${ampm}</span>`;
+            document.getElementById('date').textContent = dateString;
+        }
+        
+        updateClock();
+        
+        setInterval(updateClock, 1000);
+    </script>
+</body>
+</html>
