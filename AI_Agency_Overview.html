@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>How Our AI Automation Agency Works</title>
+<style>
+@page { size: Letter; margin: 0.55in 0.6in 0.6in 0.6in; }
+:root { --ink:#12171D; --teal:#0F5C4D; --green:#0F8F76; --lime:#C8F169; --mist:#EEF2F0; --coral:#E8553A; --slate:#5B6B7A; --line:#D5DDD9; }
+* { box-sizing: border-box; }
+body { font-family: "Carlito","Calibri","Helvetica Neue",Arial,sans-serif; color: var(--ink); font-size: 10.5pt; line-height: 1.38; margin: 0; }
+h1,h2,h3 { font-family: "Caladea","Cambria","Georgia",serif; margin: 0; }
+.cover { background: var(--ink); color: #fff; padding: 0.55in 0.5in; border-radius: 10px; margin-bottom: 14px; }
+.cover h1 { font-size: 27pt; line-height: 1.12; }
+.cover p { color: var(--lime); font-size: 12.5pt; margin: 8px 0 0; }
+.ctx { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px; }
+.ctx div { background: #1d252e; border-radius: 6px; padding: 7px 10px; font-size: 9.5pt; color: #e6ece9; }
+.ctx b { color: var(--lime); display:block; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .04em; }
+.note { background: var(--mist); border-radius: 8px; padding: 9px 12px; font-size: 9.5pt; color: #2B3A47; margin: 10px 0; }
+.note.warn { background: #FDECE8; }
+h2 { font-size: 17pt; margin: 0 0 4px; }
+.phase { display:inline-block; background: var(--green); color:#fff; font-size: 8.5pt; font-weight: 700; padding: 2px 9px; border-radius: 20px; letter-spacing:.05em; text-transform: uppercase; margin-bottom: 4px; }
+h3 { font-size: 12pt; margin: 12px 0 4px; color: var(--teal); }
+section { page-break-before: always; }
+section.first { page-break-before: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 5px 0 6px; }
+th { background: var(--ink); color: #fff; text-align: left; padding: 5px 7px; font-weight: 700; }
+td { padding: 4px 7px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr { page-break-inside: avoid; }
+td:first-child { font-weight: 700; }
+ul { margin: 3px 0 6px; padding-left: 17px; }
+li { margin: 2px 0; }
+.cards { display:grid; grid-template-columns: repeat(4,1fr); gap: 8px; margin: 8px 0; }
+.card { background: var(--mist); border-radius: 8px; padding: 9px 10px; }
+.card .big { font-family: "Caladea","Cambria",serif; font-size: 19pt; font-weight: 700; color: var(--green); line-height: 1.1; }
+.card .lab { font-size: 9pt; color: #2B3A47; }
+.diagram { margin: 8px 0; font-size: 8.8pt; }
+.bar { border-radius: 7px; padding: 5px 10px; text-align: center; font-weight: 700; margin: 4px 0; }
+.bar.orch { background: var(--ink); color: #fff; }
+.bar.critic { background: var(--coral); color: #fff; }
+.bar.mem { background: var(--teal); color: #fff; }
+.bar.hitl { background: var(--lime); color: var(--ink); }
+.bar small { display:block; font-weight: 400; font-size: 8.3pt; opacity: .92; }
+.stages { display:grid; grid-template-columns: repeat(4,1fr); gap: 7px; margin: 5px 0; }
+.stage { background: var(--mist); border-radius: 8px; padding: 7px; }
+.stage h4 { margin: 0 0 5px; font-size: 9.5pt; color: var(--teal); text-transform: uppercase; letter-spacing:.03em; }
+.chip { background:#fff; border:1px solid var(--line); border-radius: 6px; padding: 3px 6px; margin: 3px 0; }
+.chip b { display:block; font-size: 9pt; }
+.chip span { color: var(--slate); font-size: 8.3pt; }
+.tl { display:grid; grid-template-columns: repeat(5,1fr); gap: 6px; margin: 8px 0; }
+.tl div { background: var(--mist); border-radius: 8px; padding: 7px 8px; font-size: 9pt; }
+.tl b { display:block; color: var(--green); font-size: 8.8pt; }
+.tag { font-size: 8.3pt; color: var(--slate); font-style: italic; }
+.foot { font-size: 8.5pt; color: var(--slate); margin-top: 8px; }
+</style>
+</head><body>
+<section class="first">
+<div class="cover">
+  <h1>How Our AI Automation Agency Works</h1>
+  <p>A digital workforce for sales-driven businesses, delivered in five phases</p>
+  <div class="ctx">
+    <div><b>Who we serve</b>B2B services, D2C e-commerce, C2C marketplaces, D2D field sales</div>
+    <div><b>What we build</b>AI receptionist, chatbot, outreach, CRM and workflow automation</div>
+    <div><b>How we deliver</b>Fixed-scope build, then a monthly maintenance retainer</div>
+    <div><b>How we stay safe</b>Critic checks, approval gates and a human kill switch</div>
+  </div>
+</div>
+<h3>The offer at a glance</h3>
+<table>
+<tr><th style="width:19%">Offer component</th><th>What the agency delivers</th><th style="width:26%">Where it is covered</th></tr>
+<tr><td>Strategic positioning</td><td>ROI framing and bottleneck diagnosis</td><td>Phase 1: Offer and ROI summary</td></tr>
+<tr><td>Agentic architecture</td><td>Orchestrator, worker agents and shared RAG across the customer lifecycle</td><td>Phase 2: Multi-agent architecture</td></tr>
+<tr><td>Technical execution</td><td>Workflow engine, LLMs, voice and chat channels, CRM and storefront integrations</td><td>Phase 3: Tech stack and integrations</td></tr>
+<tr><td>Risk management</td><td>Critic checks, fallbacks and Slack approval gates</td><td>Phase 4: Guardrails and human-in-the-loop</td></tr>
+<tr><td>Agency business model</td><td>Upfront setup scope plus a recurring maintenance retainer</td><td>Phase 5: Deliverables and retainer</td></tr>
+</table>
+<h3>How a business experiences the five phases</h3>
+<div class="tl">
+  <div><b>Phase 1 · Week 0</b>Audit and business case agreed</div>
+  <div><b>Phase 2 · Weeks 1–3</b>Architecture and knowledge base designed</div>
+  <div><b>Phase 3 · Weeks 3–5</b>Agents and integrations built</div>
+  <div><b>Phase 4 · Weeks 5–7</b>Testing, shadow mode and approval gates</div>
+  <div><b>Phase 5 · Week 8+</b>Go-live, then monthly retainer</div>
+</div>
+<h3>What we are, in one paragraph</h3>
+<p>We are an AI automation agency. A business hires us to put a supervised team of AI agents in front of its customers and behind its operations. The agents answer calls and messages, qualify leads, book appointments, follow up, run outreach and keep the CRM current. We build and connect the system, keep it grounded in the client's own policies and data, and stay on as the team that monitors, tunes and fixes it. People remain in control of money, safety and upset customers.</p>
+</section>
+
+<section>
+<span class="phase">Phase 1 · Strategic positioning</span>
+<h2>Offer and ROI summary</h2>
+<h3>The bottlenecks we diagnose</h3>
+<table>
+<tr><th style="width:27%">Bottleneck</th><th>What the business sees</th></tr>
+<tr><td>Slow lead response</td><td>Enquiries wait hours for a reply, so buyers go to a faster competitor.</td></tr>
+<tr><td>Missed calls and after-hours gaps</td><td>Calls go to voicemail and nobody calls back.</td></tr>
+<tr><td>Repetitive support load</td><td>The team answers the same order, pricing and policy questions every day.</td></tr>
+<tr><td>Manual follow-up</td><td>Leads, quotes and abandoned carts go cold because follow-up depends on memory.</td></tr>
+<tr><td>Scattered data</td><td>Customer information sits in inboxes, spreadsheets and chat threads, not in one CRM.</td></tr>
+<tr><td>Manual admin</td><td>Onboarding, bookings, refunds and reporting are done by hand and applied inconsistently.</td></tr>
+</table>
+<h3>The solution: a supervised Digital Workforce</h3>
+<p>We replace scattered manual steps with one agentic workflow. Specialised AI agents each do one job, behind one front door for calls, chat, email and social messages. They answer from the client's own policies and live system data, and they hand off to a person whenever risk is high.</p>
+<h3>How we frame and measure ROI</h3>
+<p>Before any build, the audit turns each bottleneck into a number the client already tracks. We agree on these measures in writing and report on them every month.</p>
+<table>
+<tr><th style="width:24%">Value lever</th><th>How it is measured</th><th style="width:28%">Baseline source</th></tr>
+<tr><td>Time saved</td><td>Automated conversations × minutes each × staff cost per minute</td><td>Ticket, call and chat exports</td></tr>
+<tr><td>Revenue gained</td><td>Extra leads reached or recovered × close rate × average deal or order value</td><td>CRM and storefront data</td></tr>
+<tr><td>Speed to lead</td><td>Median first-response time, before and after</td><td>Inbox and phone logs</td></tr>
+<tr><td>Cost avoided</td><td>Missed calls, no-shows and refund errors prevented</td><td>Calendar, call and refund logs</td></tr>
+<tr><td>Cost to run</td><td>Retainer plus model and messaging usage, per resolved conversation</td><td>Our monitoring dashboard</td></tr>
+</table>
+<div class="note warn"><b>Fit test.</b> Automation only pays back where there is enough repeat volume of calls, messages or leads. We check this in the audit and say so if a client is not yet a fit.</div>
+</section>
+
+<section>
+<span class="phase">Phase 1 · Strategic positioning</span>
+<h2>Services and packages</h2>
+<h3>The services we provide</h3>
+<table>
+<tr><th style="width:22%">Service</th><th>What it does</th><th style="width:30%">Business outcome</th></tr>
+<tr><td>AI voice receptionist</td><td>Answers calls 24/7, qualifies callers, books appointments, texts back missed calls, hands off to a person when needed</td><td>No missed enquiry</td></tr>
+<tr><td>AI chatbot and messaging</td><td>Website, WhatsApp, SMS and Instagram assistants trained on the client's own knowledge base</td><td>Instant answers, fewer repeat tickets</td></tr>
+<tr><td>Outreach and AI SDR</td><td>Prospect data, personalised email sequences, follow-ups and meeting booking on authenticated domains</td><td>Steady pipeline</td></tr>
+<tr><td>CRM build and lead routing</td><td>Pipelines, lead scoring, tagging, assignment and clean data flowing from every channel</td><td>One source of truth</td></tr>
+<tr><td>Workflow automation</td><td>Connected flows across forms, CRM, calendar, payments, email and storefront</td><td>Less manual admin</td></tr>
+<tr><td>Reporting and optimisation</td><td>Weekly and monthly reports, prompt tuning, error recovery, cost control</td><td>Proof of value and steady improvement</td></tr>
+</table>
+<h3>How the services are packaged</h3>
+<table>
+<tr><th style="width:14%">Package</th><th>Includes</th><th style="width:31%">Best for</th></tr>
+<tr><td>Starter</td><td>Website chatbot on the client's knowledge base, missed-call text-back, CRM pipeline and lead tags, monthly lead report</td><td>Businesses starting with automation</td></tr>
+<tr><td>Growth</td><td>Everything in Starter, plus AI voice receptionist, automated follow-up sequences, appointment booking and reminders</td><td>Businesses losing leads to slow response</td></tr>
+<tr><td>Scale</td><td>Everything in Growth, plus outbound outreach engine, custom multi-agent workflows and a monthly optimisation call</td><td>Businesses ready to automate end to end</td></tr>
+</table>
+<p class="tag">Prices are set per client after the audit; see Phase 5 for how fees are structured.</p>
+</section>
+
+<section>
+<span class="phase">Phase 2 · Agentic architecture</span>
+<h2>End-to-end multi-agent architecture</h2>
+<div class="diagram">
+  <div class="bar orch">Orchestrator / Router Agent<small>Classifies intent, risk and language, picks the worker, holds state. It never writes to the customer.</small></div>
+  <div class="stages">
+    <div class="stage"><h4>1 · Inquiry / capture</h4>
+      <div class="chip"><b>Intake Agent</b><span>Calls, chat, email and DMs into one format</span></div>
+      <div class="chip"><b>Voice Receptionist</b><span>Answers and routes phone calls</span></div>
+      <div class="chip"><b>Outreach Agent</b><span>Outbound sequences, consent checked</span></div></div>
+    <div class="stage"><h4>2 · Qualification / processing</h4>
+      <div class="chip"><b>Enrichment Agent</b><span>Adds CRM and company data to the record</span></div>
+      <div class="chip"><b>Qualification Agent</b><span>Scores intent and fit, routes the lead</span></div>
+      <div class="chip"><b>Booking Agent</b><span>Finds slots, confirms, reminds</span></div></div>
+    <div class="stage"><h4>3 · Execution / fulfilment</h4>
+      <div class="chip"><b>Chatbot / Support Agent</b><span>Answers from the knowledge base</span></div>
+      <div class="chip"><b>Proposal Agent</b><span>Drafts quotes from approved pricing</span></div>
+      <div class="chip"><b>Order and Refund Agent</b><span>Status, changes, policy-checked refunds</span></div></div>
+    <div class="stage"><h4>4 · Retention / reporting</h4>
+      <div class="chip"><b>Follow-up and Retention</b><span>Reminders, reviews, win-back</span></div>
+      <div class="chip"><b>Reporting Agent</b><span>Weekly digest and monthly review pack</span></div></div>
+  </div>
+  <div class="bar critic">Critic / QA Agent: checks every outbound message before it is sent<small>Policy match, approved claims only, no personal data leaks, prices and dates correct, tone on brand</small></div>
+  <div class="bar hitl">Human gate in Slack: Approve · Edit · Reject<small>Money, safety, angry customers and low-confidence answers always reach a person</small></div>
+  <div class="bar mem">Shared memory: RAG knowledge base + conversation state + customer profile<small>Every agent reads from here and must cite what it used</small></div>
+</div>
+
+<h3>What each agent does</h3>
+<table>
+<tr><th style="width:21%">Agent</th><th>Job and boundaries</th><th style="width:12%">Model tier</th></tr>
+<tr><td>Orchestrator</td><td>Labels intent and risk, then routes. No customer voice, no write access.</td><td>Small, fast</td></tr>
+<tr><td>Intake</td><td>Normalises messages, detects language, removes duplicates, finds or creates the contact.</td><td>Small, fast</td></tr>
+<tr><td>Voice Receptionist</td><td>Live phone conversation, discloses it is an AI, transfers to a person on request.</td><td>Mid</td></tr>
+<tr><td>Outreach</td><td>Personalised sequences to opted-in or lawfully contactable prospects. Stops on reply.</td><td>Mid</td></tr>
+<tr><td>Enrichment</td><td>Adds company and customer context so no one is asked twice.</td><td>Small, fast</td></tr>
+<tr><td>Qualification</td><td>Scores leads against the client's criteria and assigns an owner.</td><td>Small, fast</td></tr>
+<tr><td>Booking</td><td>Reads calendars, offers slots, confirms, sends reminders, handles reschedules.</td><td>Small, fast</td></tr>
+<tr><td>Chatbot / Support</td><td>Answers from retrieved documents only. Never invents policy.</td><td>Mid</td></tr>
+<tr><td>Proposal</td><td>Builds quotes from approved price lists. Anything custom goes to a person.</td><td>Mid</td></tr>
+<tr><td>Order and Refund</td><td>Checks policy and live order data, proposes the action. Cannot exceed its limit alone.</td><td>Mid</td></tr>
+<tr><td>Follow-up and Retention</td><td>Timed reminders, review requests, win-back within consent rules.</td><td>Small, fast</td></tr>
+<tr><td>Critic / QA</td><td>A second model checks each draft against policy and approved claims.</td><td>Mid</td></tr>
+<tr><td>Reporting</td><td>KPI digest to Slack and email, with exceptions highlighted.</td><td>Small, fast</td></tr>
+</table>
+</section>
+
+<section>
+<span class="phase">Phase 2 · Agentic architecture</span>
+<h2>Shared memory: how agents stay grounded</h2>
+<div class="cards" style="grid-template-columns: repeat(3,1fr)">
+  <div class="card"><b>Knowledge base (RAG)</b><div class="lab">SOPs, policies, FAQs, pricing rules, product or service catalog, approved claims, brand voice and escalation rules. Each chunk has an owner, version and effective date. Search is hybrid (keywords plus vectors) and agents must cite the chunk they used.</div></div>
+  <div class="card"><b>Live facts from APIs</b><div class="lab">Prices, stock, availability, order status and account data are fetched from the client's systems at answer time, never from documents, so a stale file cannot quote a wrong figure.</div></div>
+  <div class="card"><b>Conversation and customer memory</b><div class="lab">Per-thread state in a database so any agent or person can continue mid-conversation. Tags and notes are written back to the CRM.</div></div>
+</div>
+<div class="note"><b>Golden rule:</b> no source found means no answer. The agent says it will check with the team and hands off instead of guessing.</div>
+
+<h2 style="margin-top:12px">How work flows through the system</h2>
+<h3>Inbound: a customer reaches out</h3>
+<ul>
+<li>A call, chat, email or DM arrives. Intake normalises it and Enrichment loads the customer record.</li>
+<li>The Orchestrator labels intent and risk, then routes to the right agent: Support, Qualification, Booking or Order.</li>
+<li>The worker drafts a reply or action. The Critic checks it. High-risk items stop at the Slack gate.</li>
+<li>The reply is sent, the CRM is updated, a follow-up is scheduled, and the outcome is logged for the weekly report.</li>
+</ul>
+<h3>Outbound: we reach out to prospects</h3>
+<ul>
+<li>Enrichment builds a prospect list from approved data sources and checks consent and suppression lists.</li>
+<li>The Outreach Agent sends a personalised sequence from authenticated domains and stops the moment someone replies.</li>
+<li>Replies go to Qualification. Interested prospects are booked by the Booking Agent and passed to the client's sales team with a summary.</li>
+</ul>
+<h3>Background: the system looks after itself</h3>
+<ul>
+<li>Nightly sync of the knowledge base with catalog, price and policy changes.</li>
+<li>Failed runs go to a dead-letter queue with an alert. Cost and quality scores are tracked per conversation.</li>
+<li>The Reporting Agent compiles the weekly digest and the monthly review pack.</li>
+</ul>
+
+</section>
+
+<section>
+<span class="phase">Phase 3 · Technical execution</span>
+<h2>Tech stack and integrations</h2>
+<table>
+<tr><th style="width:17%">Layer</th><th style="width:31%">Our standard choice</th><th>Why</th></tr>
+<tr><td>Orchestration</td><td>n8n (self-hosted or cloud)</td><td>Visual flows the client can audit, built-in Slack approval steps, wide connector coverage. If logic outgrows it we move the agent graph to LangGraph. CrewAI is not our choice for customer-facing production because its flow is less deterministic.</td></tr>
+<tr><td>LLMs</td><td>Tiered Claude models, with a second provider as failover</td><td>Small, fast models for routing and summaries, mid-tier for customer-facing answers and the Critic. Spend goes where customers read the output.</td></tr>
+<tr><td>Knowledge base</td><td>Postgres with pgvector plus an embeddings model</td><td>One database for vectors and conversation state. Qdrant only at larger scale.</td></tr>
+<tr><td>Voice</td><td>Vapi or Retell</td><td>Telephony, speech and agent hand-off for the AI receptionist. AI voice calls need caller consent.</td></tr>
+<tr><td>Chat channels</td><td>WhatsApp Business API, website widget, Gmail API, Instagram messaging</td><td>Free-form WhatsApp replies are allowed within 24 hours of the customer's last message. After that only approved templates can be sent.</td></tr>
+<tr><td>CRM and data</td><td>The client's CRM (HubSpot, GoHighLevel, Zoho, Pipedrive) or one we deploy; Apollo and Clay for prospect data</td><td>We connect to what the client already uses before adding anything new.</td></tr>
+<tr><td>Storefront, calendar, payments</td><td>Shopify or WooCommerce APIs, Google Calendar, payment provider APIs</td><td>Live order, availability and payment status.</td></tr>
+<tr><td>Agent tools</td><td>Each write action wrapped as a narrow tool, exposed through n8n's MCP server trigger</td><td>An agent can only call "issue refund up to the limit", never raw API access.</td></tr>
+<tr><td>Human gate</td><td>Slack interactive buttons</td><td>Approvals happen where the team already works.</td></tr>
+<tr><td>Observability</td><td>Langfuse traces, n8n error workflow to Slack, uptime checks</td><td>Shows cost per resolution and why a bad answer happened.</td></tr>
+<tr><td>Security</td><td>Secrets in a vault, least-privilege API scopes, personal data removed from logs, data-processing agreement</td><td>Limits the damage if a key leaks.</td></tr>
+</table>
+<p class="tag">Choices reflect common agency practice and our judgment. We confirm current vendor limits and prices with each client before build.</p>
+</section>
+
+<section>
+<span class="phase">Phase 4 · Risk management</span>
+<h2>Guardrails and human-in-the-loop gates</h2>
+<table>
+<tr><th style="width:21%">Risk class</th><th style="width:30%">What triggers it</th><th>Human gate and fallback</th></tr>
+<tr><td>Money</td><td>Refunds, credits, discounts, custom pricing or quotes above the agreed limit</td><td>Slack card with context and policy match. Buttons: Approve, Edit, Reject. Target response set per client. On timeout the customer gets a holding message and the case stays open. Never auto-approve on timeout.</td></tr>
+<tr><td>Safety and regulated topics</td><td>Health, legal, financial or safety concerns</td><td>Stop sales content, send an approved safety message, page a human at once. Agents never give professional advice.</td></tr>
+<tr><td>Angry or high-stakes customers</td><td>Negative sentiment, threats, complaints, chargeback or legal wording, VIP accounts</td><td>Hand off within minutes with a short summary and the full thread.</td></tr>
+<tr><td>Consent and compliance</td><td>Outbound calls, SMS or email; call recording; AI disclosure</td><td>Blocked unless consent is on record. Every AI voice call and chat says it is an AI.</td></tr>
+<tr><td>Irreversible actions</td><td>Cancellations, deletions, contract or account changes</td><td>Human approval always required.</td></tr>
+<tr><td>Identity</td><td>Requests for personal or account data</td><td>Verify the customer before sharing anything. Fail closed.</td></tr>
+<tr><td>Low confidence</td><td>Weak retrieval match, or the Critic rejects a draft twice</td><td>Hand off with the draft attached, so the person edits instead of starting over.</td></tr>
+</table>
+<p class="tag">Thresholds and response times are set per client in the audit. Defaults are deliberately conservative and loosened only after the data supports it.</p>
+<h3>The Critic checks every outbound message</h3>
+<ul>
+<li>It matches the cited policy and does not invent one.</li>
+<li>It uses only approved claims and wording.</li>
+<li>Prices, dates and availability agree with the live system.</li>
+<li>It contains no other customer's data and no internal notes.</li>
+<li>Tone and language match the brand voice, and the message discloses it is from an AI assistant.</li>
+</ul>
+<h3>Fallbacks and error handling</h3>
+<ul>
+<li><b>API failure:</b> retry three times with backoff, then a dead-letter queue, a Slack alert and a holding message to the customer.</li>
+<li><b>Model outage:</b> automatic failover to the second provider, with the same prompt tests passed beforehand.</li>
+<li><b>Duplicate actions:</b> every write carries an idempotency key, so a retry cannot repeat a refund or booking.</li>
+<li><b>Kill switch:</b> one flag pauses all agents, and per-agent toggles pause one. The team can go manual in seconds.</li>
+<li><b>Shadow mode:</b> for the first two weeks agents draft and people press send, so errors are caught before customers see them.</li>
+<li><b>Audit trail:</b> every action, source and approval is logged with who approved it.</li>
+</ul>
+</section>
+
+<section>
+<span class="phase">Phase 5 · Agency business model</span>
+<h2>Deliverables and retainer scope</h2>
+<h3>Initial build (fixed scope, about 6–8 weeks)</h3>
+<table>
+<tr><th style="width:23%">Workstream</th><th>Included</th><th style="width:14%">Timing</th></tr>
+<tr><td>Audit and business case</td><td>Process mapping, data and tool review, baseline measures, success metrics agreed in writing</td><td>Week 1</td></tr>
+<tr><td>Knowledge base and RAG</td><td>Collect and clean SOPs, policies, pricing and catalog data. Chunking, metadata, retrieval tests, live syncs</td><td>Weeks 2–3</td></tr>
+<tr><td>Agent deployment</td><td>Orchestrator, the agents for the chosen package, Critic, Reporting, channels, and integrations with CRM, calendar, storefront, Slack and monitoring</td><td>Weeks 3–5</td></tr>
+<tr><td>Guardrails</td><td>Approval gates, kill switch, fallbacks, consent checks, personal-data handling</td><td>Weeks 4–6</td></tr>
+<tr><td>Testing</td><td>Replay of real past conversations as a test set, pass mark agreed up front, two weeks of shadow mode</td><td>Weeks 5–7</td></tr>
+<tr><td>Launch and handover</td><td>Go-live, team training, runbook, access and documentation handed to the client</td><td>Final week</td></tr>
+</table>
+<h2 style="margin-top:12px">Monthly retainer and how we engage</h2>
+<h3>Monthly maintenance retainer</h3>
+<table>
+<tr><th style="width:25%">Service</th><th>Included</th></tr>
+<tr><td>Monitoring and error recovery</td><td>Daily checks of failed runs and the dead-letter queue. Critical issues answered within an agreed response time.</td></tr>
+<tr><td>Prompt and quality tuning</td><td>Review failed and escalated conversations, update prompts, re-run the test set before each change.</td></tr>
+<tr><td>Knowledge base upkeep</td><td>New products, services, prices and policies loaded and tested. Fixed monthly hours included.</td></tr>
+<tr><td>Token and cost optimisation</td><td>Model routing and caching reviewed to lower cost per resolved conversation.</td></tr>
+<tr><td>Reporting</td><td>Weekly digest plus a monthly review call covering the agreed ROI measures.</td></tr>
+<tr><td>Roadmap</td><td>Quarterly review and one small improvement each month, such as a new template or flow.</td></tr>
+</table>
+<h3>How our fees are structured</h3>
+<div class="cards" style="grid-template-columns: repeat(3,1fr)">
+  <div class="card"><b>One-time build fee</b><div class="lab">Fixed scope, set by package and number of integrations, agreed after the audit.</div></div>
+  <div class="card"><b>Monthly retainer</b><div class="lab">Monitoring, tuning, knowledge-base upkeep and reporting, with a minimum term.</div></div>
+  <div class="card"><b>Usage at cost</b><div class="lab">Model, voice and messaging charges passed through at cost, so the client sees real running costs.</div></div>
+</div>
+<h3>What we need from the client</h3>
+<ul>
+<li>Admin access to the CRM, storefront, calendar and messaging accounts, plus consent records and a signed data-processing agreement.</li>
+<li>Current SOPs, policies, price lists and catalog, with a named owner.</li>
+<li>A named approver for the Slack gate and a 30-minute weekly review during rollout.</li>
+</ul>
+<p style="margin-top:10px"><b>Success measures, measured monthly:</b> first-response time, share resolved without a person, satisfaction, leads recovered or booked, hours saved, cost per resolved conversation. Targets, not guarantees. <b>Out of scope unless quoted:</b> new channels after launch, custom integrations outside the agreed list, ad management, website or storefront rebuilds.</p>
+</section>
+
+<section>
+<span class="phase">Appendix · Adapting to the business model</span>
+<h2>Which agents we switch on by business model</h2>
+<table>
+<tr><th style="width:21%">Business model</th><th style="width:27%">Where automation helps most</th><th>Agents we emphasise</th></tr>
+<tr><td>B2B service</td><td>Missed calls, slow lead follow-up, no-shows</td><td>Voice Receptionist, Qualification, Booking, Proposal, Reminder and Follow-up</td></tr>
+<tr><td>D2C e-commerce</td><td>Support load, cart recovery, repeat purchase</td><td>Chatbot / Support, Order and Refund, Outreach for recovery, Retention</td></tr>
+<tr><td>C2C marketplace</td><td>Trust, fraud and disputes between two users</td><td>Moderation Agent for listings and messages, Dispute Mediation Agent (a person decides), Seller Onboarding, Fraud Signal Agent</td></tr>
+<tr><td>D2D field sales</td><td>Reps in the field with little admin time</td><td>Field-Logger Agent (voice note to CRM record), Territory and Route Agent, Follow-up Agent, Manager Digest Agent</td></tr>
+</table>
+<div class="note"><b>How a new engagement starts:</b> a short audit confirms the bottlenecks, the fit and the package. We then agree the success measures, set the approval thresholds and begin the build.</div>
+<p class="foot">Prepared December 2026.</p>
+</section>
+</body></html>
